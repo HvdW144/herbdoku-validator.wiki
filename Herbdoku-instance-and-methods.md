@@ -43,7 +43,7 @@ herbdoku.build();
 None
 
 **Related types:** <br>
-- ValidatorResult
+- [ValidatorResult](https://github.com/HvdW144/herbdoku-validator/wiki/Types-&-Interfaces#validatorresult)
 
 **Example:** <br>
 ```js
