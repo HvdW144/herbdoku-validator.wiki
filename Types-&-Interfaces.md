@@ -39,7 +39,7 @@ console.log(validatorResult);
 ```
 
 **Related:** <br>
-- The [`.build()`-method](https://github.com/HvdW144/herbdoku-validator/wiki/Herbdoku-instance-and-methods#the-build-method)
+- The [`.build()`-method](https://github.com/HvdW144/herbdoku-validator/wiki/Herbdoku-instance-&-methods#the-build-method)
 
 ## KropkiDot
 
