@@ -2,5 +2,5 @@ Here you will find the full documentation of the Herbdoku validator. All methods
 
 ## Pages
 
-- [Herbdoku instance and methods](https://github.com/HvdW144/herbdoku-validator/wiki/Herbdoku-instance-and-methods)
+- [Herbdoku instance and methods](https://github.com/HvdW144/herbdoku-validator/wiki/Herbdoku-instance-&-methods)
 - [Types & Interfaces](https://github.com/HvdW144/herbdoku-validator/wiki/Types-&-Interfaces)
