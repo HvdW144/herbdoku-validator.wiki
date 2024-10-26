@@ -3,8 +3,10 @@ Here all types & interfaces that are available to the user are documented, so al
 
 ## Contents
 
-- [`ValidatorResult`](#validatorresult)
+
 - [`KropkiDot`](#kropkidot)
+- [`Thermometer`](#thermometer)
+- [`ValidatorResult`](#validatorresult)
 
 ## KropkiDot
 
