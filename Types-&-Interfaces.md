@@ -15,7 +15,7 @@ This will be the format that you get back after calling the `.build()`-method on
 
 **Properties:** <br>
 ```js
-interface ValidatorResultTotal {
+interface ValidatorResult {
   /**
    * Contains true when all issued checks are found valid.
    */
