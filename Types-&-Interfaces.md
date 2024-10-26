@@ -9,7 +9,7 @@ Here all types & interfaces that are available to the user are documented, so al
 ## KropkiDot
 
 **Purpose:** <br>
-Should contain all the information to be able to validate a kropki dot when using `.validateKropki()`-method on a herbdoku instance.
+Contains all the information to be able to validate a kropki dot when using `.validateKropki()`-method on an herbdoku instance.
 
 **Properties:** <br>
 ```js
@@ -38,23 +38,58 @@ interface KropkiDot {
 **Example:** <br>
 ```js
 const herbdoku = new Herbdoku("1234341221434321", 4);
-const kropkiDot: KropkiDot = {
+const kropkiDotArray: KropkiDot[] = [{
   x1: 5,
   x2: 6,
   kropkiValue: 3,
   kropkiType: "white",
-};
-const result = herbdoku.validateKropki([kropkiDot]).build();
+}];
+const result = herbdoku.validateKropki(kropkiDotArray).build();
 console.log(result);
 ```
 
 **Related:** <br>
 - The `.validateKropki`-method
 
+## Thermometer
+
+**Purpose:** <br>
+Contains all the information to be able to validate a thermometer when using `.validateThermo()`-method on an herbdoku instance.
+
+**Properties:** <br>
+```js
+interface Thermometer {
+  /**
+   * The indexes through which the thermometer passes, starting from the bulb.
+   */
+  indexes: number[];
+  /**
+   * The value of the thermo. This is the minimum difference between two cells in the thermo.
+   * Use `0` for a slow thermo (eg. 12337).
+   * Default is `1`.
+   */
+  thermoDifference?: number;
+}
+
+```
+
+**Example:** <br>
+```js
+const herbdoku = new Herbdoku("1234341221434321", 4);
+const thermoArray: Thermometer[] = [
+  { indexes: [9, 7, 2, 13] }, /* 13 is invalid, 12 would be valid */
+    ];
+const result = herbdoku.validateThermo(thermoArray).build();
+console.log(result);
+```
+
+**Related:** <br>
+- The `.validateThermo`-method
+
 ## ValidatorResult
 
 **Purpose:** <br>
-This will be the format that you get back after calling the `.build()`-method on a herbdoku instance.
+This will be the format that you get back after calling the `.build()`-method on an herbdoku instance.
 
 **Properties:** <br>
 ```js
